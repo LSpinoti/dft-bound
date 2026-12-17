@@ -1,15 +1,17 @@
 /-
 Exact DFT, loglogpow:5/2+ with a smaller explicit remainder.
 
+Luka Spinoti (@LSpinoti) is the author of the proof of the refined
+bound in Race.refined and the comparison in Race.strict. OpenAI Codex
+generated the revised recurrence argument, Lean proofs and checks.
+
 Derived from Halit Ziya KARTAL's v9 prelogception2 submission, including the
 algorithm, the original 5/2+ theorem, and the reduction to OpenAI's exact RAM.
 https://github.com/bigospeedrun/verifier/tree/d618465480b544b68a06073c71b26d2d83210803/submissions/dft/halitziyakartal-halitziyav9-prelogception2
 Upstream attribution, licenses and contributions are recorded in
 Submission/texts/credits.lean and the original file headers.
 
-Changes prepared with OpenAI Codex. The new result is Race.refined, with the
-strict comparison to the earlier explicit estimate in Race.strict. The proof
-uses the new budget in Submission.Dyadic, the revised Walsh recurrence in
+The proof uses the new budget in Submission.Dyadic, the revised recurrence in
 Submission.Q64Invoice, and its analysis in Submission.Envelope and
 Submission.FivePrograms. Race.bound is the verifier's coarser endpoint.
 -/

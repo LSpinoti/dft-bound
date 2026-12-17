@@ -1,5 +1,7 @@
 # How the smaller remainder arises
 
+**Proof by [Luka Spinoti](https://github.com/LSpinoti), with OpenAI Codex.** The argument refines Halit Ziya KARTAL’s analysis of the Walsh recurrence.
+
 Let $T=\ln n, L=\ln T, R=\ln L, S=\ln R$. These quantities are used only as n tends to infinity. In the discrete recurrence write $\ell(x)=\lfloor\log_2 x\rfloor$, with $\ell(0)=0$.
 
 [KARTAL's earlier analysis](https://github.com/bigospeedrun/verifier/blob/d618465480b544b68a06073c71b26d2d83210803/submissions/dft/halitziyakartal-halitziyav9-prelogception2/Submission/FivePrograms.lean) gives $n\sqrt T L^{5/2}\exp(\sqrt R)$ as a majorant. The change is in the induction that pays for recursive Walsh transforms. The transform identities and the machine model are unchanged.

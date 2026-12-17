@@ -1,6 +1,8 @@
 # Exact DFT with a smaller remainder
 
-This submission builds on [Halit Ziya KARTAL’s v9 proof](https://github.com/bigospeedrun/verifier/pull/367). [Luka Spinoti](https://github.com/LSpinoti) prepared the refinement with OpenAI Codex, which generated the revised recurrence argument, Lean proofs and checks.
+**[Luka Spinoti](https://github.com/LSpinoti)**, author of the proof of the refined DFT bound (`Race.refined` and `Race.strict`).
+
+This proof builds on [Halit Ziya KARTAL’s v9 algorithm and original 5/2+ proof](https://github.com/bigospeedrun/verifier/pull/367). OpenAI Codex generated the revised recurrence argument, Lean proofs and checks.
 
 The submitted DFT bound is `loglogpow:5/2+`. The sharper explicit estimate is proved in `Race.refined`.
 
